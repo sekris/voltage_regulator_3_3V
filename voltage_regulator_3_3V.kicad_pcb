@@ -93,7 +93,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -1402,7 +1401,7 @@
 		(embedded_fonts no)
 		(model "D:/PROJECTS/KiCad/_Libraries/SMD_TYPE-C-006/USB-C-SMD_USB-TYPE-C-006_USB-TYPE-C-006_C2927026.step"
 			(offset
-				(xyz -0.1 -19.5 3)
+				(xyz -0.1 -19.4 3)
 			)
 			(scale
 				(xyz 1 1 1)
