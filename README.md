@@ -93,15 +93,10 @@ The ground plane provides a common return path and helps reduce ground impedance
 
 ![PCB Front](Images/pcb_3d.png)
 
-## Bill of Materials (BOM)
+### Final product
 
-| Component | Description | Part Number |
-|---|---|---|
-| U1 | 3.3V LDO Regulator | AP2112K-3.3TRG1 |
-| C1–C* | Input/Output Capacitors | Refer to schematic |
-| J1 | USB-C Connector | Refer to schematic |
-
-Refer to the KiCad schematic for the complete component values and connections.
+![PCB Front](Images/pcb_final_1.jpg)
+![PCB Front](Images/pcb_final_2.jpg)
 
 ## Manufacturing and Assembly
 
